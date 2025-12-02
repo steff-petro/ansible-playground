@@ -1,0 +1,7 @@
+- name: Test connectivity to all Kubernetes nodes via IAP
+  hosts: all
+  gather_facts: false
+
+  tasks:
+    - name: Ping node
+      ansible.builtin.ping:
