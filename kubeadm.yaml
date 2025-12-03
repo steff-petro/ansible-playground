@@ -22,6 +22,7 @@
         url: https://pkgs.k8s.io/core:/stable:/v1.34/deb/Release.key
         dest: /tmp/kubernetes-release.key
         mode: "0644"
+        force: false
 
     - name: Convert Kubernetes key to GPG keyring if not already done
       command: >
